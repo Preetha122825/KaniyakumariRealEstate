@@ -1,0 +1,6 @@
+{
+  "name": "Kanyakumari Real Estate",
+  "description": "Find your dream property in Kanyakumari district. Buy, rent, and sell houses, apartments, villas, plots, land, and commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
